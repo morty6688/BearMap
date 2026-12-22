@@ -1,5 +1,7 @@
 # BearMap
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange.svg)](https://github.com/the-shop/mitnc)
+
 [README_CN](README.md)
 
 Project source address: [CS61B-sp18 Proj3](https://sp18.datastructur.es/materials/proj/proj3/proj3)
