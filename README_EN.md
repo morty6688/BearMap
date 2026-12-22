@@ -59,3 +59,7 @@ This project records my version.
 - Autocompletion: User can search a point they want through autocompletion. This feature is implemented through constructing a trie.
 
 - Nearest Neighbor Search: User can get the nearest neighbor location of the mouse double click point. This feature is implemented through constructing a k-d tree.
+
+## License
+
+Original work by morty6688 is licensed under [MITNC-1.0](LICENSE). Course materials, starter code, datasets and other third-party materials are excluded and retain their original terms.
